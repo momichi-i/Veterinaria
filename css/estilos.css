@@ -1,0 +1,127 @@
+header {
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(92, 64, 51);
+    font-size: 18px;
+}
+
+header nav a {
+    color: aliceblue;
+}
+
+header nav a:hover {
+    color: rgb(140, 157, 122);
+}
+
+body {
+    background-color:rgb(245, 245, 220);
+    color: black;
+}
+
+h1 {
+    color: rgb(92, 64, 51);
+    text-align: center;
+    font-size: 40px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-family: 'Verdana', sans-serif;
+}
+
+figure.imagenprincipal {
+    display: flex;
+    justify-content: center;
+}
+
+img.principal {
+    width: 800px;
+    border: 5px solid rgb(92, 64, 51);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+p.slogan {
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(92, 64, 51);
+    font-style: italic;
+    text-align: center;
+}
+
+p.subslogan{
+    font-size: 20px;
+    color: rgb(92, 64, 51);
+    font-style: italic;
+    text-align: center;
+}
+
+hr {
+    border: none;
+    padding: 1px;
+    background-color: rgb(51, 78, 22);
+    margin-top: 40px;
+    margin-bottom: 40px;
+    width: 90%;
+    border-radius: 5px;
+}
+
+div.animales h2 {
+    color: rgb(140, 157, 122);
+    text-align: center;
+    font-size: 30px;
+    letter-spacing: 2px;
+    font-family: 'Verdana', sans-serif;
+    margin-bottom: 40px;
+}
+
+.c1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.c1 img {
+    width: 400px;
+    border: 6px solid black;
+}
+
+article.caja {
+    box-shadow: -5px 5px 10px rgb(92, 64, 51);
+    margin-bottom: 25px;
+    background-color:rgb(140, 157, 122);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+footer {
+    background-color: rgb(92, 64, 51);
+    color: rgb(204, 202, 202);
+    text-align: center;
+}
+
+/* QUIENES SOMOS */
+
+section.quienessomos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0;
+}
+
+div.infovet p {
+    font-family: 'Verdana', sans-serif;
+    text-align: justify;
+    font-size: 18px;
+    margin-left: 50px;
+}
+
+.imgqs img {
+    width: 600px;
+    border-radius: 20px;
+    margin-right: 50px;
+}
+
+/* SERVICIOS */
+
